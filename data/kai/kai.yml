@@ -1,0 +1,13 @@
+name: "Kai"
+description: "Kai is a customer support AI agent by Gritsa that answers and acts on inbound email, chat and voice conversations, keeping one context when a customer switches channels. It connects to CRMs, ERPs and online stores such as Shopify and WooCommerce through MCP. Paid plans with a 14-day free trial."
+source_url: "https://tellkai.com/"
+category: "AI Support Agents"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+  - "omnichannel"
+  - "ecommerce"
+icon_url: "https://icons.duckduckgo.com/ip3/tellkai.com.ico"
+markdown: "## Pricing\n\nPaid, with a 14-day free trial that needs no payment details. Starter $49/month (one channel, 1,000 AI-handled conversations), Scale Up $199/month (all channels, 5,000 conversations, integrations and API access), Enterprise on request.\n\n## Links\n\n- Website: <https://tellkai.com/>\n- Pricing: <https://tellkai.com/pricing/>\n- Integrations: <https://tellkai.com/integrations/>\n"
+updated_at: "2026-12-17 01:55"
